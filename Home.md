@@ -25,6 +25,8 @@ Azure ML Studio > (Workspace を選択) > エンドポイント を開き、**�
 
 **＋作成** から Phi3.5-mini-instruct などを選択して作成します。
 
+Azure ML Studio > (Workspace を選択) > 接続 を開き、カスタムキーを作成、エンドポイントおよびキーを登録します。
+
 # Microsoft Learn
 
 Azure Machine Learning の基盤モデルを微調整する

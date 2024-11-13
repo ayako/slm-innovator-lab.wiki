@@ -42,3 +42,7 @@ Azure ML Studio > (Workspace を選択) > 接続 を開き、カスタムキー�
 
 - [Training: Azure Machine Learning の基盤モデルを微調整する](https://learn.microsoft.com/ja-jp/training/modules/finetune-foundation-model-with-azure-machine-learning/)
 - [Training: 大規模言語モデル (LLM) アプリを開発するためのプロンプト フローの概要](https://learn.microsoft.com/ja-jp/training/modules/get-started-prompt-flow/)
+
+
+##
+[AI learning hub](https://learn.microsoft.com/en-us/ai/?tabs=business-technical-leader)

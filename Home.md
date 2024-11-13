@@ -1,5 +1,12 @@
 Welcome to the slm-innovator-lab wiki!
 
+# 本日の会議リンク
+リンク
+Microsoft Teams [Need help?](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Den-US&data=05%7C02%7Cdaka%40microsoft.com%7Cbd28408b68354a7d781e08dcffbd3212%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C638666435276094077%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=nU1sGR1aqh7PdQtCdi3t%2FxQNrixbYJV4KQ%2Fejxl9bDA%3D&reserved=0)
+[Join the meeting now](https://nam06.safelinks.protection.outlook.com/ap/t-59584e83/?url=https%3A%2F%2Fteams.microsoft.com%2Fl%2Fmeetup-join%2F19%253ameeting_NjYzOTM4NmUtMDcxNS00YTQ4LWJlNzQtMmQxNTJhZTgzNmMx%2540thread.v2%2F0%3Fcontext%3D%257b%2522Tid%2522%253a%252272f988bf-86f1-41af-91ab-2d7cd011db47%2522%252c%2522Oid%2522%253a%2522977411a3-a8e0-4c3c-8082-45d04a738356%2522%257d&data=05%7C02%7Cdaka%40microsoft.com%7Cbd28408b68354a7d781e08dcffbd3212%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C638666435276104335%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=UMTVbWTbFPX1x8UfAQCtn2O5jb81TlxewGqOQCLUoD8%3D&reserved=0)
+Meeting ID: 262 873 679 93
+Passcode: 4dd5E5
+
 # Microsoft Learn
 
 Azure Machine Learning の基盤モデルを微調整する

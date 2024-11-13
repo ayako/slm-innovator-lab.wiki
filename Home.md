@@ -7,6 +7,10 @@ Microsoft Teams [Need help?](https://nam06.safelinks.protection.outlook.com/?url
 Meeting ID: 262 873 679 93
 Passcode: 4dd5E5
 
+# 本日の資料
+
+[SLM_Innov_lab_SLM & Fine-Tuning_jp.pdf](https://github.com/ayako/slm-innovator-lab/blob/main/SLM_Innov_lab_SLM%20%26%20Fine-Tuning_jp.pdf)
+
 # Microsoft Learn
 
 Azure Machine Learning の基盤モデルを微調整する

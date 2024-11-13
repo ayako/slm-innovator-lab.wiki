@@ -27,6 +27,9 @@ Azure ML Studio > (Workspace を選択) > エンドポイント を開き、**�
 
 Azure ML Studio > (Workspace を選択) > 接続 を開き、カスタムキーを作成、エンドポイントおよびキーを登録します。
 
+詳しい手順は [lab3.2.1_promptflow_en.md](https://github.com/ayako/slm-innovator-lab/blob/main/3_llmops-aistudio/3_2_prototyping/lab3.2.1_promptflow_en.md) 2️⃣ をご覧ください。
+
+
 # Microsoft Learn
 
 ## Azure AI Studio

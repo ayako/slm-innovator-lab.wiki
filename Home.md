@@ -1,6 +1,6 @@
 Welcome to the slm-innovator-lab wiki!
 
-Microsoft Learn
+# Microsoft Learn
 
 Azure Machine Learning の基盤モデルを微調整する
 

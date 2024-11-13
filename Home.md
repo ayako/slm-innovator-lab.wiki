@@ -11,6 +11,20 @@ Passcode: 4dd5E5
 
 [SLM_Innov_lab_SLM & Fine-Tuning_jp.pdf](https://github.com/ayako/slm-innovator-lab/blob/main/SLM_Innov_lab_SLM%20%26%20Fine-Tuning_jp.pdf)
 
+# Troubleshooting
+
+## 2.1: Fine-tune したモデルがダウンロードできない
+
+Azure ML Studio で利用しているユーザーに Azure Storage の以下のアクセス権を直接追加してください。
+- "Storage Blob Data Contributor (ストレージ BLOB データ共同作成者)"
+- "Storage File Data Privileged Contributor"
+
+## 3: Fine-tune したモデルの代わりに Azure でホストされているモデルを利用したい
+
+Azure ML Studio > (Workspace を選択) > エンドポイント を開き、**サーバレスエンドポイント** タブを開きます。
+
+**＋作成** から Phi3.5-mini-instruct などを選択して作成します。
+
 # Microsoft Learn
 
 Azure Machine Learning の基盤モデルを微調整する

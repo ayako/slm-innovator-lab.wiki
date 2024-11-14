@@ -22,6 +22,17 @@ Azure ML Studio > (Workspace を選択) > 接続 を開き、カスタムキー�
 
 詳しい手順は [lab3.2.1_promptflow_en.md](https://github.com/ayako/slm-innovator-lab/blob/main/3_llmops-aistudio/3_2_prototyping/lab3.2.1_promptflow_en.md) 2️⃣ をご覧ください。
 
+# Clean-up
+
+不要な課金を避けるため、以下をご確認いただき、必要に応じて削除をお願いいたします。
+
+- Azure ML Studio から 
+  - コンピューティングインスタンス(Standard_DS11_v2) の停止: デフォルトではアイドル状態1時間ののち自動停止となっていますが、設定を変更した場合などご注意ください
+  - コンピューティングクラスター(Standard_NC24ads_A100_v4): エラーを起こしてノードが停止されないケースがあるので、処理中(稼働中)のノードが残っていないか確認 
+  - エンドポイントで Serving しているコンピューティングインスタンス(Standard_NC6v3)の停止、削除
+
+- Azure Portal から
+(Optional)今回作成した Resource Group ごとリソースを削除いただいても構いません。
 
 # Microsoft Learn
 
